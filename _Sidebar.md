@@ -1,0 +1,13 @@
+- [홈](https://github.com/codestates/Hypotato-server/wiki)
+
+- 기획
+
+  * [Requirements](https://github.com/codestates/Hypotato-server/wiki/Requirements)
+  * [Position](https://github.com/codestates/Hypotato-server/wiki/Position)
+  * [DB schema](https://github.com/codestates/Hypotato-server/wiki/DB-Schema)
+  * [FlowChart](https://github.com/codestates/Hypotato-server/wiki/FlowChart)
+  * [Wireframe](https://github.com/codestates/Hypotato-server/wiki/Wireframe)
+  * [Stack](https://github.com/codestates/Hypotato-server/wiki/Stack)
+  * [API](https://github.com/codestates/Hypotato-server/wiki/API)
+  * [Final App View](https://github.com/codestates/Hypotato-server/wiki/Final-App-View)
+ 
